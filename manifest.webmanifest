@@ -1,0 +1,26 @@
+{
+  "name": "ALYSION 戰術助手 — 數碼寶貝卡牌大師比對與攻略",
+  "short_name": "Alysion助手",
+  "description": "DIGIMON ALYSION 大師牌組比對、CP 備案計算、牌組代碼、實戰起手與對局攻略 PWA。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
