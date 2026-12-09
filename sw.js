@@ -1,5 +1,5 @@
-const SHELL_CACHE = 'alysion-shell-v2';
-const DATA_CACHE = 'alysion-data-v2';
+const SHELL_CACHE = 'alysion-shell-v3';
+const DATA_CACHE = 'alysion-data-v3';
 const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
